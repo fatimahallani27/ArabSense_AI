@@ -1,0 +1,39 @@
+
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Model weights
+*.pt
+
+# IDE settings
+.vscode/
+
+# Private raw Instagram data
+data/raw/
+
+# Converted audio files
+data/processed/audio/
+
+# Generated files not needed in Git
+outputs/processed_audio/
+outputs/images/annotated/
+outputs/images/annotated_filtered/

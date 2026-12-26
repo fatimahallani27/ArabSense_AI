@@ -1,0 +1,6 @@
+﻿track_id,duration_s,detected_language,model_size,processing_time_s
+audio1,35.0,ar,base,13.46
+audio2,62.08,ar,base,84.79
+audio3,172.12,ar,base,159.23
+audio4,48.88,ar,base,90.19
+audio5,295.22,ar,base,221.24
